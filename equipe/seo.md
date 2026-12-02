@@ -53,7 +53,9 @@ Legenda de concorrência/busca: estimativa qualitativa. Busca = A/M/B; Concorrê
 9. **#12 cor/comprimento x #13 fino/curto.** "Comprimento" aparece nas duas; em #13, tratar só do comprimento do cabelo natural mínimo; em #12, do comprimento do aplique.
 10. **Cuidados com fita/queratina/tic tac nos guias x #9.** Guias: cuidados específicos; #9: lavar e secar em geral, com tabela por técnica.
 
-## (b) Revisão on-page dos 4 guias (sem edição nesta rodada)
+## (b) Revisão on-page dos 4 guias (sugestões; aplicadas parcialmente em 02/12 17h)
+
+**Aplicado em 02/12 17h (aprovado pelo Gestor, regra 8):** (1) H2 em forma de pergunta nos 4 guias, conforme as sugestões abaixo (nenhum link com #âncora apontava para H2 renomeado); (2) descriptions dos 4 guias (tipos, fita e tic tac trocadas; queratina mantida, já citava "mega hair de queratina"); (3) titles só de fita adesiva e tic tac; titles de queratina e do pilar mantidos (recusado); (4) FAQ: tipos (trocada "Os preços da tabela..." por "Qual a diferença entre mega hair e aplique?" e nova "Aplique estraga o cabelo?"), fita ("Fita adesiva ou queratina: qual é melhor?"), queratina (2 novas), tic tac ("Tic tac de cabelo humano ou sintético: qual escolher?"). **Não aplicado:** nova seção H2 "Qual a diferença entre mega hair e aplique?" no pilar (exige texto novo; coberta só pelo FAQ), FAQ "fita em cabelo fino" e "tic tac todos os dias", link ao guia de queratina dentro do FAQ (o FAQ é texto puro).
 
 Verificação: todos têm title <= 60 e description <= 155 (títulos 60/58/48/55; descrições 137 a 143). Todos têm 5 FAQs e 8 H2, e 1.667 a 1.932 palavras (contagem do arquivo inteiro com frontmatter, então o corpo é um pouco menor, mas acima de 1.200).
 
