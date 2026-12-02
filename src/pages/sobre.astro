@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, AUTOR } from '../config';
+---
+<Base title="Sobre o Apliques" description="Quem faz o Apliques, como os guias sobre extensões de cabelo são escritos e como o site se mantém.">
+  <div class="prose prose-slate max-w-none prose-a:text-marca">
+    <h1>Sobre o Apliques</h1>
+    <p>
+      O {SITE.name} é um guia independente sobre apliques e extensões de cabelo. Explicamos como cada técnica funciona,
+      quanto tempo dura, os cuidados do dia a dia, o que muda o preço e como escolher o aplique certo para cada tipo de cabelo.
+    </p>
+    <h2 id="quem-escreve">Quem escreve</h2>
+    <p>
+      Os guias são escritos e revisados por <strong>{AUTOR.nome}</strong>, editor do site. Informações técnicas são
+      conferidas em fontes como fabricantes, entidades de dermatologia e órgãos de defesa do consumidor. Veja a
+      <a href="/politica-editorial/">política editorial</a>.
+    </p>
+    <h2>Como o site se mantém</h2>
+    <p>
+      O acesso é gratuito. O site exibe anúncios do Google AdSense, identificados como publicidade, e pode ter links de
+      afiliado para lojas, sempre sinalizados.
+    </p>
+    <h2>Fale com a gente</h2>
+    <p>Correções e sugestões: <a href="/contato/">página de contato</a>.</p>
+  </div>
+</Base>
