@@ -5,7 +5,7 @@ A estratégia é cauda longa, ou seja, uma página por pergunta específica, por
 Busca e concorrência são estimativas qualitativas (A/M/B): não temos Search Console nem ferramenta de volume.
 A coluna Produtos mostra onde entra a caixa `<Produtos>` (afiliado, fica invisível até haver link).
 
-Status: ✅ no ar · ⬜ a fazer. Em 05/12 entraram 5, 6, 14, 28, 32 e 34 (10 guias no total). Lote 2 de 05/12: 15, 16, 17, 33, 35 e 48 (16 guias).
+Status: ✅ no ar · ⬜ a fazer. Em 05/12 entraram 5, 6, 14, 28, 32 e 34 (10 guias no total). Lote 2 de 05/12: 15, 16, 17, 33, 35 e 48 (16 guias). Lote 3: 23, 36, 37, 38, 39 e 40 (22 guias).
 
 ## Bloco 1: técnicas (fecha o pilar)
 | # | Slug | Palavra principal | Busca | Produtos | Status |
@@ -36,7 +36,7 @@ Status: ✅ no ar · ⬜ a fazer. Em 05/12 entraram 5, 6, 14, 28, 32 e 34 (10 gu
 | 20 | escolha/cabelo-remy | o que é cabelo remy | M | — | ⬜ |
 | 21 | escolha/aplique-fibra-organica | fibra orgânica ou sintética | M | — | ⬜ |
 | 22 | escolha/como-comprar-aplique-pela-internet | comprar aplique online sem erro | M | todos | ⬜ |
-| 23 | escolha/qual-aplique-dura-mais | qual aplique dura mais | M | — | ⬜ |
+| 23 | escolha/qual-aplique-dura-mais | qual aplique dura mais | M | — | ✅ |
 | 24 | escolha/qual-aplique-estraga-menos | qual aplique estraga menos | M | — | ⬜ |
 | 25 | escolha/aplique-para-casamento-formatura | aplique para festa ou casamento | B-M | kit tic tac | ⬜ |
 | 26 | escolha/aplique-cabelo-loiro-luzes | aplique em cabelo loiro / com luzes | B-M | — | ⬜ |
@@ -57,11 +57,11 @@ Status: ✅ no ar · ⬜ a fazer. Em 05/12 entraram 5, 6, 14, 28, 32 e 34 (10 gu
 | 33 | cuidados/manutencao-do-aplique | manutenção de mega hair | M | — | ✅ |
 | 34 | cuidados/aplique-danifica-o-cabelo | mega hair estraga o cabelo | A | — | ✅ |
 | 35 | cuidados/como-dormir-com-aplique | como dormir com mega hair | M | touca cetim | ✅ |
-| 36 | cuidados/pode-ir-a-praia-e-piscina-com-aplique | mega hair na praia e piscina | M | — | ⬜ |
-| 37 | cuidados/pode-pintar-aplique | dá para pintar mega hair | M | — | ⬜ |
-| 38 | cuidados/chapinha-e-babyliss-no-aplique | chapinha no mega hair | M | protetor térmico | ⬜ |
-| 39 | cuidados/aplique-embaracado-como-desembaracar | mega hair embaraçado | M | escova | ⬜ |
-| 40 | cuidados/aplique-ressecado-como-hidratar | hidratar mega hair | M | condicionador, óleo | ⬜ |
+| 36 | cuidados/pode-ir-a-praia-e-piscina-com-aplique | mega hair na praia e piscina | M | — | ✅ |
+| 37 | cuidados/pode-pintar-aplique | dá para pintar mega hair | M | — | ✅ |
+| 38 | cuidados/chapinha-e-babyliss-no-aplique | chapinha no mega hair | M | protetor térmico | ✅ |
+| 39 | cuidados/aplique-embaracado-como-desembaracar | mega hair embaraçado | M | escova | ✅ |
+| 40 | cuidados/aplique-ressecado-como-hidratar | hidratar mega hair | M | condicionador, óleo | ✅ |
 | 41 | cuidados/aplique-coceira-no-couro-cabeludo | coceira com mega hair | M | — (YMYL) | ⬜ |
 | 42 | cuidados/aplique-soltando-o-que-fazer | mega hair soltando | M | — | ⬜ |
 | 43 | cuidados/melhores-penteados-com-aplique | penteados com mega hair | M | — | ⬜ |
