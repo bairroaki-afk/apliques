@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import ListaGuias from '../../components/ListaGuias.astro';
 import Anuncio from '../../components/Anuncio.astro';
 import Dica from '../../components/mdx/Dica.astro';
+import Produtos from '../../components/mdx/Produtos.astro';
 import { todosGuias, slugDe, urlDe, dataBR, type Guia } from '../../lib/guias';
 import { SITE, TEMAS, AUTOR } from '../../config';
 
@@ -88,7 +89,7 @@ const jsonLd = [
         )}
         <Anuncio posicao="topo" />
         <div class="prose prose-slate max-w-none prose-headings:scroll-mt-20 prose-h2:mt-10 prose-h2:text-[24px] prose-a:text-marca prose-table:text-sm prose-li:my-1">
-          <Content components={{ Dica }} />
+          <Content components={{ Dica, Produtos }} />
         </div>
         <Anuncio posicao="meio" />
         <section class="mt-10">

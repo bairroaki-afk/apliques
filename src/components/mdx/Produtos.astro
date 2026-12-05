@@ -1,0 +1,29 @@
+---
+// Uso no MDX: <Produtos itens={['shampoo-sem-sulfato', 'escova-para-aplique']} />
+// Só aparece se ao menos um item tiver link de afiliado ativo em src/data/produtos.ts.
+import { PRODUTOS, NOME_PROGRAMA, linksAtivos } from '../../data/produtos';
+interface Props { itens: string[]; titulo?: string }
+const { itens, titulo = 'Produtos que ajudam nesse cuidado' } = Astro.props;
+for (const id of itens) if (!PRODUTOS[id]) throw new Error(`Produto desconhecido em <Produtos>: ${id}`);
+const lista = itens.map((id) => ({ ...PRODUTOS[id], ativos: linksAtivos(PRODUTOS[id]) })).filter((p) => p.ativos.length);
+---
+{lista.length > 0 && (
+  <aside class="not-prose my-8 rounded-2xl border border-slate-200 p-4 sm:p-5" aria-label="Links de afiliado">
+    <p class="mb-1 text-[11px] uppercase tracking-wider text-slate-400">Links de afiliado</p>
+    <p class="mb-3 font-bold text-slate-900">{titulo}</p>
+    <ul class="space-y-4">
+      {lista.map((p) => (
+        <li>
+          <p class="font-semibold text-slate-900">{p.nome}</p>
+          <p class="text-[15px] text-slate-700">{p.motivo}</p>
+          <p class="mt-1 flex flex-wrap gap-2">
+            {p.ativos.map(([prog, url]) => (
+              <a href={url} rel="sponsored nofollow noopener" target="_blank" class="rounded-full border border-marca/30 px-3 py-1 text-sm font-medium text-marca hover:bg-marca-clara">Ver na {NOME_PROGRAMA[prog]}</a>
+            ))}
+          </p>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-3 text-xs text-slate-500">Se você comprar por esses links, o site pode receber uma comissão, sem custo extra para você. Confira preço, descrição e política de troca na loja.</p>
+  </aside>
+)}
