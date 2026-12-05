@@ -5,7 +5,7 @@ A estratégia é cauda longa, ou seja, uma página por pergunta específica, por
 Busca e concorrência são estimativas qualitativas (A/M/B): não temos Search Console nem ferramenta de volume.
 A coluna Produtos mostra onde entra a caixa `<Produtos>` (afiliado, fica invisível até haver link).
 
-Status: ✅ no ar · ⬜ a fazer. Em 05/12 entraram 5, 6, 14, 28, 32 e 34 (10 guias no total).
+Status: ✅ no ar · ⬜ a fazer. Em 05/12 entraram 5, 6, 14, 28, 32 e 34 (10 guias no total). Lote 2 de 05/12: 15, 16, 17, 33, 35 e 48 (16 guias).
 
 ## Bloco 1: técnicas (fecha o pilar)
 | # | Slug | Palavra principal | Busca | Produtos | Status |
@@ -28,9 +28,9 @@ Status: ✅ no ar · ⬜ a fazer. Em 05/12 entraram 5, 6, 14, 28, 32 e 34 (10 gu
 | # | Slug | Palavra principal | Busca | Produtos | Status |
 |---|---|---|---|---|---|
 | 14 | escolha/cabelo-humano-ou-sintetico | aplique humano ou sintético | M | kit tic tac | ✅ |
-| 15 | escolha/cor-e-comprimento-do-aplique | cor de mega hair | M | — | ⬜ |
-| 16 | escolha/aplique-cabelo-fino-ou-curto | mega hair em cabelo fino | M | — | ⬜ |
-| 17 | escolha/aplique-cabelo-cacheado-crespo | aplique para cabelo cacheado | M | — | ⬜ |
+| 15 | escolha/cor-e-comprimento-do-aplique | cor de mega hair | M | — | ✅ |
+| 16 | escolha/aplique-cabelo-fino-ou-curto | mega hair em cabelo fino | M | — | ✅ |
+| 17 | escolha/aplique-cabelo-cacheado-crespo | aplique para cabelo cacheado | M | — | ✅ |
 | 18 | escolha/quantas-gramas-de-mega-hair | quantas gramas de mega hair | M | — | ⬜ |
 | 19 | escolha/cabelo-brasileiro-indiano-europeu | cabelo brasileiro, indiano ou europeu | M | — | ⬜ |
 | 20 | escolha/cabelo-remy | o que é cabelo remy | M | — | ⬜ |
@@ -54,9 +54,9 @@ Status: ✅ no ar · ⬜ a fazer. Em 05/12 entraram 5, 6, 14, 28, 32 e 34 (10 gu
 | # | Slug | Palavra principal | Busca | Produtos | Status |
 |---|---|---|---|---|---|
 | 32 | cuidados/como-lavar-cabelo-com-aplique | como lavar mega hair | M | shampoo, condicionador | ✅ |
-| 33 | cuidados/manutencao-do-aplique | manutenção de mega hair | M | — | ⬜ |
+| 33 | cuidados/manutencao-do-aplique | manutenção de mega hair | M | — | ✅ |
 | 34 | cuidados/aplique-danifica-o-cabelo | mega hair estraga o cabelo | A | — | ✅ |
-| 35 | cuidados/como-dormir-com-aplique | como dormir com mega hair | M | touca cetim | ⬜ |
+| 35 | cuidados/como-dormir-com-aplique | como dormir com mega hair | M | touca cetim | ✅ |
 | 36 | cuidados/pode-ir-a-praia-e-piscina-com-aplique | mega hair na praia e piscina | M | — | ⬜ |
 | 37 | cuidados/pode-pintar-aplique | dá para pintar mega hair | M | — | ⬜ |
 | 38 | cuidados/chapinha-e-babyliss-no-aplique | chapinha no mega hair | M | protetor térmico | ⬜ |
@@ -73,7 +73,7 @@ Status: ✅ no ar · ⬜ a fazer. Em 05/12 entraram 5, 6, 14, 28, 32 e 34 (10 gu
 ## Bloco 5: colocação e retirada
 | # | Slug | Palavra principal | Busca | Produtos | Status |
 |---|---|---|---|---|---|
-| 48 | colocacao/como-tirar-aplique-em-casa | como tirar mega hair em casa | M | removedor | ⬜ |
+| 48 | colocacao/como-tirar-aplique-em-casa | como tirar mega hair em casa | M | removedor | ✅ |
 | 49 | colocacao/como-colocar-mega-hair-em-casa | como colocar mega hair em casa | M | kit tic tac | ⬜ |
 | 50 | colocacao/quanto-tempo-demora-colocar | quanto tempo demora para colocar mega hair | B-M | — | ⬜ |
 | 51 | colocacao/primeira-vez-de-aplique | primeira vez de mega hair: o que esperar | M | — | ⬜ |
