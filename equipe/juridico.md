@@ -31,3 +31,8 @@ Pedido do Flávio em 05/12/2026: todo lote passa por esta revisão antes do push
 - **LGPD:** o Consent Mode do Google começa como "negado" até o leitor aceitar no banner de cookies (`Consentimento.astro`). A política de privacidade já cita AdSense e cookies.
 - **Pendente do Google:** os anúncios só aparecem depois que o site for aprovado (status "Preparando" em 05/12).
 - **Resultado:** aprovado para subir.
+
+### 06/12/2026: Google Analytics (tag do Google GTM-KL84T8PJ)
+- **O que mudou:** criada a propriedade GA4 "apliques.com.br" (fuso de São Paulo, moeda R$) na conta do Flávio, com um fluxo web próprio. O ID da tag do Google foi colocado em `src/config.ts`. Não é o ID do Brasil Viagem.
+- **LGPD:** a tag só carrega depois que o leitor aceita no banner (`Consentimento.astro`, com Consent Mode "negado" até a escolha), e a política de privacidade já descreve o Google Analytics.
+- **Resultado:** aprovado para subir.

@@ -12,7 +12,7 @@ export const SITE = {
   adsenseSlots: { topo: '4830040176', meio: '3516958502', fim: '2203876835' } as Record<'topo' | 'meio' | 'fim', string>,
   googleVerificacao: '',
   bingVerificacao: '',
-  gaId: '',
+  gaId: 'GTM-KL84T8PJ',
 };
 
 export const AUTOR = {
