@@ -21,5 +21,5 @@ Pedido do Flávio em 05/12/2026: todo lote passa por esta revisão antes do push
 - **"Garantir" trocado por "indicar"** num conselho sobre o profissional, para não sugerir promessa.
 - **Dermatologista presente:** 22 de 22 guias.
 - **Marcas citadas:** nenhuma.
-- **Pendência para o Flávio decidir (não bloqueia):** os guias antigos de fita, queratina e tipos trazem faixas em R$ ("a partir de cerca de R$ 1.000/1.500"). Foram checados em 02/12 e estão marcados como estimativa de 2026, mas são os únicos números em reais do site. Manter ou trocar por faixas sem valor?
+- **Pendência para o Flávio decidir (não bloqueia):** os guias antigos de fita, queratina e tipos trazem faixas em R$ ("a partir de cerca de R$ 1.000/1.500"). Foram checados em 02/12 e estão marcados como estimativa de 2026, mas são os únicos números em reais do site. Manter ou trocar por faixas sem valor? **Decisão do Flávio (05/12/2026): manter como está.**
 - **Resultado:** aprovado para subir.
