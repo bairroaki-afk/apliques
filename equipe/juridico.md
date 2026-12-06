@@ -23,3 +23,11 @@ Pedido do Flávio em 05/12/2026: todo lote passa por esta revisão antes do push
 - **Marcas citadas:** nenhuma.
 - **Pendência para o Flávio decidir (não bloqueia):** os guias antigos de fita, queratina e tipos trazem faixas em R$ ("a partir de cerca de R$ 1.000/1.500"). Foram checados em 02/12 e estão marcados como estimativa de 2026, mas são os únicos números em reais do site. Manter ou trocar por faixas sem valor? **Decisão do Flávio (05/12/2026): manter como está.**
 - **Resultado:** aprovado para subir.
+
+### 05/12/2026: blocos de anúncio AdSense ligados
+- **O que mudou:** 3 blocos de display criados no painel do Flávio (apliques-topo 4830040176, apliques-meio 3516958502, apliques-fim 2203876835) e preenchidos em `src/config.ts`.
+- **Onde aparecem:** só nos 22 guias, sempre depois do título (nunca antes do h1). Fora dos guias, nenhuma página recebe bloco.
+- **Identificação:** cada bloco tem o rótulo "Publicidade" (CDC art. 36). O bloco do meio fica separado da caixa de afiliados, que tem rótulo próprio.
+- **LGPD:** o Consent Mode do Google começa como "negado" até o leitor aceitar no banner de cookies (`Consentimento.astro`). A política de privacidade já cita AdSense e cookies.
+- **Pendente do Google:** os anúncios só aparecem depois que o site for aprovado (status "Preparando" em 05/12).
+- **Resultado:** aprovado para subir.

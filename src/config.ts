@@ -9,7 +9,7 @@ export const SITE = {
   email: 'contato@apliques.com.br',
   // Mesma conta do AdSense do Brasil Viagem. O site precisa ser adicionado e aprovado no painel do AdSense.
   adsenseClient: 'ca-pub-3241057099489363',
-  adsenseSlots: { topo: '', meio: '', fim: '' } as Record<'topo' | 'meio' | 'fim', string>,
+  adsenseSlots: { topo: '4830040176', meio: '3516958502', fim: '2203876835' } as Record<'topo' | 'meio' | 'fim', string>,
   googleVerificacao: '',
   bingVerificacao: '',
   gaId: '',
